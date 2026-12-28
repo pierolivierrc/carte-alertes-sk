@@ -1,0 +1,330 @@
+FEATURE_ID,nom_zone
+fea1-1525,m.r. de Deer Forks incluant Burstall et Estuary
+fea1-1526,m.r. de Happyland incluant Leader Prelate et Mendham
+fea1-1527,m.r. d'Enterprise incluant Richmound
+fea1-1528,m.r. de Fox Valley incluant Fox Valley
+fea1-1529,m.r. de Big Stick incluant Golden Prairie
+fea1-1530,m.r. de Clinworth incluant Sceptre Lemsford et Portreeve
+fea1-1531,m.r. de Miry Creek incluant Abbey Lancer et Shackleton
+fea1-1532,m.r. de Pittville incluant Hazlet
+fea1-1533,m.r. de Piapot incluant Piapot
+fea1-1534,m.r. de Gull Lake incluant Gull Lake et Tompkins
+fea1-1535,m.r. de Carmichael incluant Carmichael
+fea1-1537,m.r. de Lacadena incluant Kyle Tyner et Sanctuary
+fea1-1538,m.r. de Victory incluant Beechy
+fea1-1539,m.r. de Canaan incluant Lucky Lake
+fea1-1540,m.r. de Riverside incluant Cabri Pennant et Success
+fea1-1541,m.r. de Saskatchewan Landing incluant Stewart Valley
+fea1-1542,m.r. de Webb incluant Webb et le lac Antelope
+fea1-1543,m.r. de Swift Current incluant Swift Current et Wymark
+fea1-1544,m.r. du Lac Pelletier incluant Blumenhof
+fea1-1545,m.r. d'Excelsior incluant Waldeck Rush Lake et Main Centre
+fea1-1546,m.r. de Morse incluant Herbert Morse Ernfold et Gouldtown
+fea1-1547,m.r. de Coulee incluant Neidpath et McMahon
+fea1-1548,m.r. de Lawtonia incluant Hodgeville
+fea1-1549,m.r. de Glen Bain incluant Glen Bain
+fea1-1550,m.r. de Whiska Creek incluant Vanguard Neville et Pambrun
+fea1-1552,m.r. de Maple Creek incluant Maple Creek
+fea1-1553,m.r. de Maple Creek incluant Cypress Hills Prov. Park
+fea1-1554,m.r. de Reno incluant Consul Robsart et Willow Creek
+fea1-1555,m.r. d'Arlington incluant Dollard
+fea1-1556,m.r. de White Valley incluant Eastend et Ravenscrag
+fea1-1557,m.r. de Frontier incluant Frontier et Claydon
+fea1-1558,m.r. de Bone Creek incluant Simmie et Scotsguard
+fea1-1559,m.r. de Grassy Creek incluant Shaunavon
+fea1-1560,m.r. de Wise Creek incluant Cadillac et Admiral
+fea1-1561,m.r. de Lone Tree incluant Climax et Bracken
+fea1-1562,m.r. de Val Marie incluant Val Marie Orkney et Monchy
+fea1-1563,m.r. d'Auvergne incluant Ponteix et Aneroid
+fea1-1564,m.r. de Pinto Creek incluant Kincaid et Hazenmore
+fea1-1565,m.r. de Glen McPherson à l'ouest de Mankota
+fea1-1566,m.r. de Mankota incluant Mankota et Ferland
+fea1-1567,ville de Regina
+fea1-1569,m.r. de Maple Bush incluant Riverhurst et Douglas Prov. Park
+fea1-1570,m.r. de Huron incluant Tugaske
+fea1-1571,m.r. d'Enfield incluant Central Butte
+fea1-1572,m.r. d'Eyebrow incluant Eyebrow et Brownlee
+fea1-1573,m.r. de Craik incluant Craik et Aylesbury
+fea1-1574,m.r. de Sarnia incluant Holdfast Chamberlain et Dilke
+fea1-1575,m.r. de Marquis incluant Tuxford Keeler et Buffalo Pound
+fea1-1576,m.r. de Dufferin incluant Bethune et Findlater
+fea1-1577,m.r. de Chaplin incluant Chaplin
+fea1-1578,m.r. de Wheatlands incluant Mortlach et Parkbeg
+fea1-1579,m.r. de Shamrock incluant Shamrock et Kelstern
+fea1-1580,m.r. de Rodgers incluant Coderre et Courval
+fea1-1581,m.r. de Caron incluant Caronport et Caron
+fea1-1583,m.r. de Pense incluant Pense Belle Plaine et Stony Beach
+fea1-1584,ville de Moose Jaw
+fea1-1585,m.r. de Hillsborough incluant Crestwynd et le lac Old Wives
+fea1-1586,m.r. de Redburn incluant Rouleau et Hearne
+fea1-1587,m.r. de Baildon incluant Briercrest
+fea1-3703,m.r. de Moose Jaw à l'est de la route 2 incluant Pasqua
+fea1-3704,m.r. de Moose Jaw à l'ouest de la route 2 incluant Bushell Park
+fea1-1589,m.r. de McKillop incluant Strasbourg et Rowans Ravine Prov. Park
+fea1-1590,m.r. de Longlaketon incluant Earl Grey et Silton
+fea1-1591,m.r. de Lumsden incluant Lumsden Regina Beach et Craven
+fea1-1592,m.r. de Cupar incluant Southey Cupar et Markinch
+fea1-1593,m.r. de Lipton incluant Lipton et Dysart
+fea1-1594,m.r. de Tullymet incluant la rés. ind. Peepeekisis
+fea1-1596,m.r. de Bratt's Lake incluant Wilcox Corinne et Estlin
+fea1-3702,m.r. de Sherwood à l'est de la route 6
+fea1-3701,m.r. de Sherwood à l'ouest de la route 6 incluant Grand Coulee
+fea1-1597,m.r. de Lajord incluant Lajord Kronau et Riceton
+fea1-1598,m.r. de Francis incluant Vibank Sedley et Odessa
+fea1-1599,m.r. de Montmartre incluant la rés. ind. Assiniboine
+fea1-1600,m.r. d'Edenwold incluant Balgonie et la rés. ind. Piapot
+fea1-1601,m.r. de North Qu'Appelle incluant Fort Qu'Appelle
+fea1-1602,m.r. de South Qu'Appelle incluant Qu'Appelle et Edgeley
+fea1-1603,m.r. d'Abernethy incluant Balcarres et Abernethy
+fea1-1604,m.r. d'Indian Head incluant Indian Head et Sintaluta
+fea1-1606,m.r. de Gravelbourg incluant Gravelbourg et Bateman
+fea1-1607,m.r. de Sutton incluant Mazenod Palmer et Vantage
+fea1-1608,m.r. de Wood River incluant Lafleche Woodrow et Melaval
+fea1-1609,m.r. de Stonehenge incluant Limerick et Congress
+fea1-1610,m.r. de Waverley incluant Glentworth et Fir Mountain
+fea1-1611,m.r. d'Old Post incluant Wood Mountain et Killdeer
+fea1-1612,m.r. de Lake Johnson incluant Mossbank et Ardill
+fea1-1613,m.r. de Terrell incluant Spring Valley et Cardross
+fea1-1614,m.r. de Lake of The Rivers incluant Assiniboia
+fea1-1615,m.r. d'Excel incluant Viceroy Ormiston et Verwood
+fea1-1616,m.r. de Willow Bunch incluant Willow Bunch et St Victor
+fea1-1617,m.r. de Poplar Valley incluant Rockglen et Fife Lake
+fea1-1618,m.r. de Hart Butte incluant Coronach
+fea1-1619,m.r. d'Elmsthorpe incluant Avonlea et Truax
+fea1-1620,m.r. de Key West incluant Ogema et Kayville
+fea1-1621,m.r. de Bengough incluant Bengough
+fea1-1622,m.r. de The Gap incluant Ceylon et Hardy
+fea1-1623,m.r. de Happy Valley incluant Big Beaver
+fea1-1624,m.r. de Surprise Valley incluant Minton et Regway
+fea1-1626,m.r. de Caledonia incluant Milestone et Parry
+fea1-1627,m.r. de Scott incluant Yellow Grass Lang et Lewvan
+fea1-1628,m.r. de Norton incluant Pangman et Khedive
+fea1-1629,m.r. de Brokenshell incluant Trossachs
+fea1-1630,m.r. de Wellington incluant Cedoux Colfax et Tyvan
+fea1-1631,m.r. de Fillmore incluant Fillmore Creelman et Osage
+fea1-1632,m.r. de Weyburn incluant Weyburn et McTaggart
+fea1-1633,m.r. de Griffin incluant Griffin et Froude
+fea1-1634,m.r. de Laurier incluant Radville
+fea1-1635,m.r. de Lomond incluant Colgate et Goodwater
+fea1-1636,m.r. de Lake Alma incluant Lake Alma et Beaubier
+fea1-1637,m.r. de Souris Valley incluant Tribune et Oungre
+fea1-1638,m.r. de Cymri incluant Midale Macoun et Halbrite
+fea1-1639,m.r. de Benson incluant Benson
+fea1-1640,m.r. de Cambria incluant Torquay et Outram
+fea1-1641,m.r. d'Estevan incluant Estevan et Hitchcock
+fea1-1643,m.r. de Garry incluant Jedburgh
+fea1-1644,m.r. d'Orkney incluant Yorkton Springside et Ebenezer
+fea1-1645,m.r. de Stanley incluant Goodeve Fenwood et Duff
+fea1-1646,m.r. de Cana incluant Melville
+fea1-1647,m.r. de McLeod incluant Lemberg et Neudorf
+fea1-1648,m.r. de Grayson incluant Grayson Dubuc et Killaly
+fea1-1649,m.r. de Wallace incluant Rhein Stornoway Tonkin et Rokeby
+fea1-1650,m.r. de Calder incluant Calder et Wroxton
+fea1-1651,m.r. de Saltcoats incluant Saltcoats et Bredenbury
+fea1-1652,m.r. de Churchbridge incluant Churchbridge et MacNutt
+fea1-1653,m.r. de Fertile Belt incluant Esterhazy Stockholm et Bangor
+fea1-1654,m.r. de Langenburg incluant Langenburg Yarbo et Marchwell
+fea1-1655,m.r. de Spy Hill incluant Spy Hill Gerald et Tantallon
+fea1-1657,m.r. de Wolseley incluant Wolseley et Summerberry
+fea1-1658,m.r. d'Elcapo incluant Broadview et la rés. ind. Cowessess
+fea1-1659,m.r. de Chester incluant Windthorst Glenavon et Peebles
+fea1-1660,m.r. de Hazelwood au sud de Kipling
+fea1-1661,m.r. de Golden West incluant la rés. ind. Ocean Man et Handsworth
+fea1-1662,m.r. de Kingsley incluant Kipling
+fea1-1663,m.r. de Silverwood au sud de Whitewood
+fea1-1664,m.r. de Wawken incluant Wawota Kennedy et Kenosee Lake
+fea1-1665,m.r. de Martin incluant Wapella et Red Jacket
+fea1-1666,m.r. de Moosomin incluant Moosomin Welwyn et Fleming
+fea1-1667,m.r. de Walpole incluant Kelso
+fea1-1668,m.r. de Maryfield incluant Maryfield et Fairlight
+fea1-1669,m.r. de Willowdale incluant Whitewood et la rés. ind. Ochapowace
+fea1-1670,m.r. de Rocanville incluant Rocanville
+fea1-1672,m.r. de Tecumseh incluant Stoughton Forget et Heward
+fea1-1673,m.r. de Brock incluant Arcola et Kisbey
+fea1-1674,m.r. de Browning incluant Lampman
+fea1-1675,m.r. de Coalfields incluant Bienfait et North Portal
+fea1-1676,m.r. de Moose Creek incluant Alameda
+fea1-1677,m.r. d'Enniskillen incluant Oxbow et Northgate
+fea1-1678,m.r. de Moose Mountain incluant Carlyle et Manor
+fea1-1679,m.r. d'Antler incluant Redvers Antler et Wauchope
+fea1-1680,m.r. de Storthoaks incluant Storthoaks et Fertile
+fea1-1681,m.r. de Reciprocity incluant Alida
+fea1-1682,m.r. de Mount Pleasant incluant Carnduff
+fea1-1683,m.r. d'Argyle incluant Gainsborough et Carievale
+fea1-1685,m.r. de Hudson Bay incluant et les rés. ind. Shoal Lake et Red Earth
+fea1-1686,m.r. de Hudson Bay incluant Hudson Bay et Reserve
+fea1-1687,m.r. de Porcupine incluant Porcupine Plain et Weekes
+fea1-1689,m.r. de Hazel Dell incluant Lintlaw et Hazel Dell
+fea1-1690,m.r. de Preeceville incluant Preeceville et Sturgis
+fea1-1691,m.r. d'Invermay incluant Invermay et Rama
+fea1-1692,m.r. de Buchanan incluant Buchanan Amsterdam et Tadmore
+fea1-1693,m.r. d'Insinger incluant Theodore et Sheho
+fea1-1694,m.r. de Good Lake incluant Canora et Good Spirit Lake Prov. Park
+fea1-1695,m.r. de Keys incluant la rés. ind. The Key
+fea1-1696,m.r. de St Philips incluant Pelly et St Philips
+fea1-1697,m.r. de Sliding Hills incluant Veregin Mikado et Hamton
+fea1-1698,m.r. de Côte incluant Kamsack Togo et Duck Mountain Prov. Park
+fea1-1699,m.r. de Clayton incluant Norquay Stenen et Swan Plain
+fea1-1700,m.r. de Livingston incluant Arran
+fea1-1701,ville de Saskatoon
+fea1-1703,m.r. de Spiritwood incluant Spiritwood et Leoville
+fea1-1704,m.r. de Canwood incluant Debden et la rés. ind. Big River
+fea1-1705,m.r. de Meeting Lake
+fea1-1706,m.r. de Leask incluant Leask la rés. ind. Mistawasis et Parkside
+fea1-1707,m.r. de Shellbrook incluant la rés. ind. Sturgeon Lake
+fea1-1708,m.r. de Duck Lake incluant Duck Lake et la rés. ind. Beardy's
+fea1-1709,district de Lakeland incluant les lacs Emma et Anglin
+fea1-1710,m.r. de Paddockwood incluant le lac Candle et Paddockwood
+fea1-1711,m.r. de Buckland incluant la rés. ind. Wahpeton et Spruce Home
+fea1-1712,m.r. de Garden River incluant Meath Park et Albertville
+fea1-1713,ville de Prince Albert
+fea1-1714,m.r. de Prince Albert incluant Davis
+fea1-1715,m.r. de Birch Hills incluant la rés. ind. Muskoday
+fea1-1716,m.r. de St Louis incluant la rés. ind. One Arrow et Domremy
+fea1-1718,m.r. de Torch River incluant Choiceland et White Fox
+fea1-1719,m.r. de Nipawin incluant Nipawin Aylsham et Pontrilas
+fea1-1720,m.r. de Moose Range incluant Carrot River et Tobin Lake
+fea1-1721,m.r. de Kinistino incluant Kinistino et la rés. ind. James Smith
+fea1-1722,m.r. d'Invergordon incluant Yellow Creek et Tarnopol
+fea1-1723,m.r. de Flett's Springs incluant Beatty Ethelton et Pathlow
+fea1-1724,m.r. de Three Lakes incluant Middle Lake et St Benedict
+fea1-1725,m.r. de Lake Lenore incluant St. Brieux
+fea1-1726,m.r. de Willow Creek incluant Gronlid et Fairy Glen
+fea1-1727,m.r. de Connaught incluant Ridgedale et New Osgoode
+fea1-1728,m.r. de Star City incluant Melfort et Star City
+fea1-1729,m.r. de Tisdale incluant Tisdale Eldersley et Sylvania
+fea1-1730,m.r. de Pleasantdale incluant Naicam et Pleasantdale
+fea1-1731,m.r. de Barrier Valley incluant Archerwill et McKague
+fea1-1732,m.r. d'Arborfield incluant Arborfield et Zenon Park
+fea1-1733,m.r. de Bjorkdale incluant Greenwater Lake Prov. Park
+fea1-1735,m.r. de Redberry incluant Hafford et Krydor
+fea1-1736,m.r. de Blaine Lake incluant Blaine Lake
+fea1-1737,m.r. de Great Bend incluant Radisson et Borden
+fea1-1738,m.r. de Laird incluant Waldheim Hepburn et Laird
+fea1-1739,m.r. de Rosthern incluant Rosthern Hague et Carlton
+fea1-1740,m.r. d'Eagle Creek incluant Arelee et Sonningdale
+fea1-1742,m.r. de Perdue incluant Perdue et Kinley
+fea1-1743,m.r. de Vanscoy incluant Delisle Asquith et Vanscoy
+fea1-3705,m.r. de Corman Park au nord-est de la route Yellowhead incl. Martensville Warman et Langham
+fea1-3706,m.r. de Corman Park au sud-ouest de la route Yellowhead
+fea1-1744,m.r. d'Aberdeen incluant Aberdeen
+fea1-1745,m.r. de Fish Creek incluant Alvena
+fea1-1746,m.r. de Hoodoo incluant Wakaw et Cudworth
+fea1-1747,m.r. de Grant incluant Vonda Prud'homme et Smuts
+fea1-1748,m.r. de Bayne incluant Bruno Peterson et Dana
+fea1-1749,m.r. de Colonsay incluant Colonsay et Meacham
+fea1-1750,m.r. de Viscount incluant Viscount et Plunkett
+fea1-1751,m.r. de Blucher incluant Allan Clavet Bradwell et Elstow
+fea1-1753,m.r. de Harris incluant Harris et Tessier
+fea1-1754,m.r. de Montrose incluant Donovan et Swanson
+fea1-1755,m.r. de Milden incluant Dinsmore Milden et Wiseton
+fea1-1756,m.r. de Fertile Valley incluant Conquest Macrorie et Bounty
+fea1-1757,m.r. de King George au nord-ouest de Lucky Lake
+fea1-1758,m.r. de Coteau incluant Birsay et Danielson Prov. Park
+fea1-1759,m.r. de Dundurn incluant Dundurn et Blackstrap Prov. Park
+fea1-1760,m.r. de Rudy incluant Outlook et Glenside
+fea1-1761,m.r. de Rosedale incluant Hanley
+fea1-1762,m.r. de Loreburn incluant Elbow Loreburn et Hawarden
+fea1-1763,m.r. de Lost River incluant South Allan et les collines Allan
+fea1-1764,m.r. de Morris incluant Watrous Young et Zelma
+fea1-1765,m.r. de McCraney incluant Kenaston et Bladworth
+fea1-1766,m.r. de Wood Creek incluant Simpson
+fea1-1767,m.r. d'Arm River incluant Davidson et Girvin
+fea1-1768,m.r. de Willner à l'ouest de Davidson
+fea1-1769,m.r. de Big Arm incluant Imperial et Liberty
+fea1-1771,m.r. de Humboldt incluant Humboldt Carmel et Fulda
+fea1-1772,m.r. de St Peter incluant Muenster et Lake Lenore
+fea1-1773,m.r. de Wolverine incluant Burr
+fea1-1774,m.r. de Leroy incluant Leroy
+fea1-1775,m.r. de Spalding incluant Spalding
+fea1-1776,m.r. de Ponass Lake incluant Rose Valley Fosston et Nora
+fea1-1777,m.r. de Lakeside incluant Watson et Quill Lake
+fea1-1778,m.r. de Lakeview incluant Wadena et Clair
+fea1-1779,m.r. d'Usborne incluant Lanigan Drake et Guernsey
+fea1-1780,m.r. de Prairie Rose incluant Jansen et Esk
+fea1-1781,m.r. de Wreford incluant Nokomis et Venn
+fea1-1782,m.r. de Mount Hope incluant Semans
+fea1-1783,m.r. de Last Mountain Valley incluant Govan et Duval
+fea1-1784,m.r. de Big Quill incluant Wynyard Dafoe et Kandahar
+fea1-1785,m.r. d'Elfros incluant Elfros Leslie et Mozart
+fea1-1786,m.r. de Kutawa incluant Raymore Punnichy et la rés. ind. Poor Man
+fea1-1787,m.r. d'Emerald incluant Wishart et Bankend
+fea1-1788,m.r. de Touchwood incluant Serath et Touchwood Hills Prov. Park
+fea1-1789,m.r. de Kellross incluant Kelliher et Lestock
+fea1-1790,m.r. de Kelvington incluant la rés. ind. Yellowquill
+fea1-1791,m.r. de Sasman incluant Margo Kylemore et Nut Mountain
+fea1-1792,m.r. de Foam Lake incluant Foam Lake et la rés. ind. Fishing Lake
+fea1-1793,m.r. d'Ituna Bon Accord incluant Ituna et Hubbard
+fea1-1795,m.r. de Meadow Lake incluant la rés. ind. Waterhen
+fea1-1796,m.r. de Beaver River incluant Pierceland et Goodsoil
+fea1-1797,Green Lake
+fea1-1798,m.r. de Loon Lake incluant Loon Lake et Makwa
+fea1-1799,m.r. de Big River incluant Big River et Chitek Lake
+fea1-1801,m.r. de Frenchman Butte incluant St. Walburg
+fea1-1802,m.r. de Mervin incluant Turtleford Mervin et Spruce Lake
+fea1-1803,m.r. de Turtle River incluant Edam et Vawn
+fea1-1804,m.r. de Britannia incluant Hillmond
+fea1-1805,m.r. de Wilton incluant Lashburn Marshall et Lone Rock
+fea1-1806,m.r. d'Eldon incluant Maidstone et Waseca
+fea1-1807,m.r. de Paynton incluant Paynton
+fea1-1808,m.r. de Manitou Lake incluant Marsden
+fea1-1809,m.r. de Hillsdale incluant Neilburg et Baldwinton
+fea1-1810,m.r. de Senlac incluant Senlac
+fea1-1811,m.r. de Round Valley incluant Unity
+fea1-1812,m.r. de Cut Knife incluant Cut Knife
+fea1-1813,m.r. de Battle River incluant la rés. ind. Sweet Grass et Delmas
+fea1-1814,m.r. de Buffalo incluant Phippen
+fea1-1815,m.r. de Parkdale incluant Glaslyn et Fairholme
+fea1-1816,m.r. de Medstead incluant Medstead Belbutte et Birch Lake
+fea1-1817,m.r. de Meota incluant Meota et The Battlefords Prov. Park
+fea1-1818,m.r. de Round Hill incluant Rabbit Lake et Whitkow
+fea1-1819,The Battlefords
+fea1-1820,m.r. de North Battleford au nord-ouest de The Battlefords
+fea1-1821,m.r. de Douglas incluant Speers Richard et Alticane
+fea1-1822,m.r. de Mayfield incluant Maymont Denholm et Fielding
+fea1-1823,m.r. de Glenside au nord de Biggar
+fea1-1825,m.r. d'Eye Hill incluant Macklin Denzil et Evesham
+fea1-1826,m.r. de Grass Lake incluant Salvador et Reward
+fea1-1827,m.r. de Heart's Hill incluant Cactus Lake
+fea1-1828,m.r. de Progress incluant Kerrobert et Luseland
+fea1-1829,m.r. de Tramping Lake incluant Scott et Revenue
+fea1-1830,m.r. de Reford incluant Wilkie Landis et Leipzig
+fea1-1831,m.r. de Mariposa incluant Tramping Lake et Broadacres
+fea1-1832,m.r. de Grandview incluant Handel et Kelfield
+fea1-1833,m.r. de Rosemount incluant Cando et Traynor
+fea1-1834,m.r. de Biggar incluant Biggar et Springwater
+fea1-1835,m.r. d'Antelope Park incluant Loverna et Hoosier
+fea1-1836,m.r. de Prairiedale incluant Major et Smiley
+fea1-1837,m.r. de Milton incluant Alsask et Marengo
+fea1-1838,m.r. d'Oakdale incluant Coleville
+fea1-1839,m.r. de Winslow incluant Dodsland et Plenty
+fea1-1840,m.r. de Kindersley incluant Kindersley Brock et Flaxcombe
+fea1-1841,m.r. de Mountain View incluant Herschel et Stranraer
+fea1-1842,m.r. de Marriott au sud de Biggar
+fea1-1843,m.r. de Pleasant Valley incluant McGee et Fiske
+fea1-1844,m.r. de St. Andrews incluant Rosetown et Zealandia
+fea1-1845,m.r. de Chesterfield incluant Eatonia et Mantario
+fea1-1846,m.r. de Newcombe incluant Glidden et Madison
+fea1-1847,m.r. de Monet incluant Elrose Wartime et Forgan
+fea1-1848,m.r. de Snipe Lake incluant Eston et Plato
+fea1-1852,ville de Lloydminster
+fea1-1855,Buffalo Narrows et lac Peter Pond
+fea1-1856,Île à la Crosse et Beauval
+fea1-1858,route 165 entre routes 2 et 914 incluant lac Pinehouse
+fea1-1859,Lac La Ronge Prov. Park incluant La Ronge
+fea1-1860,Candle Lake Prov. Park et Narrow Hills Prov. Park
+fea1-1861,Montreal Lake et Molanosa
+fea1-1862,parc nat. de Prince Albert
+fea1-1864,route 135 incluant Pelican Narrows et Sandy Bay
+fea1-1865,mine Seabee
+fea1-1866,ch. du lac Hanson à l'est de route 135 incluant Creighton
+fea1-1867,ch. du lac Hanson entre les routes 165 et 135
+fea1-1868,Cumberland House
+fea1-1869,Uranium City - Camsell Portage
+fea1-1871,Fond-du-Lac
+fea1-1872,Stony Rapids et Black Lake
+fea1-1874,mine du lac Cluff
+fea1-1875,La Loche et Clearwater River Prov. Park
+fea1-1876,Cree Lake - lac Key
+fea1-1877,Wollaston Lake - baie Collins
+fea1-1878,Southend - Brabant Lake - Kinoosao
