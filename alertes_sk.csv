@@ -1,11 +1,11 @@
 FEATURE_ID,nom_zone,niveau,nb_alertes,alertes,details,maj
-fea1-1525,m.r. de Deer Forks incluant Burstall et Estuary,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 08 h 23 (HNC)
-fea1-1526,m.r. de Happyland incluant Leader Prelate et Mendham,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 08 h 23 (HNC)
-fea1-1527,m.r. d'Enterprise incluant Richmound,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 08 h 23 (HNC)
-fea1-1528,m.r. de Fox Valley incluant Fox Valley,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 08 h 23 (HNC)
-fea1-1529,m.r. de Big Stick incluant Golden Prairie,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 08 h 23 (HNC)
-fea1-1530,m.r. de Clinworth incluant Sceptre Lemsford et Portreeve,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 08 h 23 (HNC)
-fea1-1531,m.r. de Miry Creek incluant Abbey Lancer et Shackleton,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 08 h 23 (HNC)
+fea1-1525,m.r. de Deer Forks incluant Burstall et Estuary,Avertissement / Alerte / Avis — Rouge,1,Tornade,Avertissement de tornade (rouge) — impact : élevé,2026-12-28 08 h 47 (HNC) [TEST]
+fea1-1526,m.r. de Happyland incluant Leader Prelate et Mendham,Avertissement / Alerte / Avis — Orange,2,Blizzard + Poudrerie,Avertissement de blizzard (orange) — impact : élevé | Avis de poudrerie (jaune),2026-12-28 08 h 47 (HNC) [TEST]
+fea1-1527,m.r. d'Enterprise incluant Richmound,Avertissement / Alerte / Avis — Jaune,1,Vent,Avertissement de vent (jaune) — impact : modéré,2026-12-28 08 h 47 (HNC) [TEST]
+fea1-1528,m.r. de Fox Valley incluant Fox Valley,Veille — Rouge,1,Orages violents (veille),Veille d'orages violents (rouge) — impact : élevé,2026-12-28 08 h 47 (HNC) [TEST]
+fea1-1529,m.r. de Big Stick incluant Golden Prairie,Veille — Orange,1,Tempête hivernale (veille),Veille de tempête hivernale (orange) — impact : modéré,2026-12-28 08 h 47 (HNC) [TEST]
+fea1-1530,m.r. de Clinworth incluant Sceptre Lemsford et Portreeve,Veille — Jaune,1,Refroidissement éolien (veille),Veille de refroidissement éolien (jaune) — impact : modéré,2026-12-28 08 h 47 (HNC) [TEST]
+fea1-1531,m.r. de Miry Creek incluant Abbey Lancer et Shackleton,Bulletin spécial,1,Bulletin météo,Bulletin météorologique spécial,2026-12-28 08 h 47 (HNC) [TEST]
 fea1-1532,m.r. de Pittville incluant Hazlet,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 08 h 23 (HNC)
 fea1-1533,m.r. de Piapot incluant Piapot,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 08 h 23 (HNC)
 fea1-1534,m.r. de Gull Lake incluant Gull Lake et Tompkins,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 08 h 23 (HNC)
