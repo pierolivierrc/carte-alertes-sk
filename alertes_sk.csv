@@ -1,7 +1,7 @@
 FEATURE_ID,nom_zone,niveau,nb_alertes,alertes,details,maj
-fea1-1525,m.r. de Deer Forks incluant Burstall et Estuary,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 09 h 29 (HNC)
-fea1-1526,m.r. de Happyland incluant Leader Prelate et Mendham,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 09 h 29 (HNC)
-fea1-1527,m.r. d'Enterprise incluant Richmound,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 09 h 29 (HNC)
+fea1-1525,m.r. de Deer Forks incluant Burstall et Estuary,Alertes — Rouge,1,Tornade,Avertissement de tornade (rouge) — impact : élevé,2026-12-28 09 h 01 (HNC) [TEST]
+fea1-1526,m.r. de Happyland incluant Leader Prelate et Mendham,Alertes — Orange,2,Blizzard + Poudrerie,Avertissement de blizzard (orange) — impact : élevé | Avis de poudrerie (jaune),2026-12-28 09 h 01 (HNC) [TEST]
+fea1-1527,m.r. d'Enterprise incluant Richmound,Alertes — Jaune,1,Vent,Avertissement de vent (jaune) — impact : modéré,2026-12-28 09 h 01 (HNC) [TEST]
 fea1-1528,m.r. de Fox Valley incluant Fox Valley,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 09 h 29 (HNC)
 fea1-1529,m.r. de Big Stick incluant Golden Prairie,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 09 h 29 (HNC)
 fea1-1530,m.r. de Clinworth incluant Sceptre Lemsford et Portreeve,Aucune alerte,0,Aucune alerte,Aucune alerte active.,2026-12-28 09 h 29 (HNC)
