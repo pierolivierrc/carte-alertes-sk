@@ -38,9 +38,9 @@ MAX_PAGES = 20
 
 # Ordre de priorité officiel (1 = plus grave, 8 = calme)
 ORDRE_NIVEAUX = {
-    "Avertissement / Alerte / Avis — Rouge": 1,
-    "Avertissement / Alerte / Avis — Orange": 2,
-    "Avertissement / Alerte / Avis — Jaune": 3,
+    "Alertes — Rouge": 1,
+    "Alertes — Orange": 2,
+    "Alertes — Jaune": 3,
     "Veille — Rouge": 4,
     "Veille — Orange": 5,
     "Veille — Jaune": 6,
@@ -182,7 +182,7 @@ def classer_niveau(props: dict) -> str:
         return "Bulletin spécial"
     if famille == "veille":
         return f"Veille — {couleur or 'Jaune'}"
-    return f"Avertissement / Alerte / Avis — {couleur or 'Jaune'}"
+    return f"Alertes — {couleur or 'Jaune'}"
 
 
 def nom_alerte_court(props: dict) -> str:
