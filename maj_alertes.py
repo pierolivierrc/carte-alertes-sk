@@ -14,12 +14,32 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 # --- Réglages ---
 PROVINCE = "SK"
-FUSEAU = "America/Regina"  # Heure normale du Centre (HNC) toute l'année
-SUFFIXE_HEURE = "HNC"
+DECALAGE_UTC = -6      # UTC-6 toute l'année (sans changement d'heure)
+SUFFIXE_HEURE = "HNC"  # Heure normale du Centre (UTC-6 toute l'année)
+
+MOIS_FR = {
+    1: "janvier",
+    2: "février",
+    3: "mars",
+    4: "avril",
+    5: "mai",
+    6: "juin",
+    7: "juillet",
+    8: "août",
+    9: "septembre",
+    10: "octobre",
+    11: "novembre",
+    12: "décembre",
+}
+
+
+def formater_maj(dt: datetime) -> str:
+    jour = "1er" if dt.day == 1 else str(dt.day)
+    mois = MOIS_FR[dt.month]
+    return f"{jour} {mois} {dt.year} à {dt.hour} h {dt.minute:02d} ({SUFFIXE_HEURE})"
 
 BASE_DIR = Path(__file__).resolve().parent
 FICHIER_REFERENCE = BASE_DIR / "zones_reference.csv"
@@ -69,6 +89,13 @@ def nettoyer_cellule(valeur: object, max_car: int | None = None) -> str:
         texte = texte[: max_car - 1].rstrip() + "…"
     return texte
 
+def majuscule_debut(texte: str) -> str:
+    """Met uniquement la première lettre en majuscule sans modifier le reste."""
+    texte = texte.strip()
+    if not texte:
+        return ""
+    return texte[0].upper() + texte[1:]
+
 
 def charger_zones_reference() -> list[tuple[str, str]]:
     """Charge toutes les zones fixes de la Saskatchewan (ordre conservé)."""
@@ -77,7 +104,8 @@ def charger_zones_reference() -> list[tuple[str, str]]:
         lecteur = csv.DictReader(f)
         for ligne in lecteur:
             fid = (ligne.get("FEATURE_ID") or ligne.get("feature_id") or "").strip()
-            nom = (ligne.get("nom_zone") or "").strip()
+            nom = majuscule_debut(ligne.get("nom_zone") or "")
+            nom = re.sub(r"^M\.r\.", "M.R.", nom)  # Évite « M.r. » en début de nom
             if fid:
                 zones.append((fid, nom))
     if not zones:
@@ -206,7 +234,7 @@ def nom_alerte_complet(props: dict) -> str:
 
 
 def construire_detail_alerte(props: dict, niveau: str) -> str:
-    titre = nom_alerte_complet(props)
+    titre = majuscule_debut(nom_alerte_complet(props))
     couleur = determiner_couleur(props)
     if couleur and couleur.lower() not in titre.lower():
         entete = f"{titre} ({couleur.lower()})"
@@ -217,7 +245,7 @@ def construire_detail_alerte(props: dict, niveau: str) -> str:
 
     impact = nettoyer_cellule(props.get("impact_fr"))
     if impact:
-        entete += f" — impact : {impact}"
+        entete += f"<br>Impact : {majuscule_debut(impact)}"
     return entete
 
 
@@ -259,11 +287,7 @@ def main() -> None:
             }
         )
 
-    try:
-        tz_regina = ZoneInfo(FUSEAU)
-    except ZoneInfoNotFoundError:
-        tz_regina = timezone(timedelta(hours=-6))  # Repli Windows (HNC toute l'année)
-    maintenant = datetime.now(tz_regina).strftime(f"%Y-%m-%d %H h %M ({SUFFIXE_HEURE})")
+    maintenant = formater_maj(datetime.now(timezone(timedelta(hours=DECALAGE_UTC))))
 
     lignes_sortie = []
     zones_en_alerte = 0
@@ -282,7 +306,7 @@ def main() -> None:
         niveau_max = actives[0]["niveau"]
         nb = len(actives)
         resume_alertes = " + ".join(a["court"] for a in actives)
-        details = " | ".join(a["detail"] for a in actives)
+        details = "<br><br>".join(a["detail"] for a in actives)
 
         lignes_sortie.append(
             [fid, nom_zone, niveau_max, nb, resume_alertes, details, maintenant]
