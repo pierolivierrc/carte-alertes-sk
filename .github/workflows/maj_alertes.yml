@@ -2,7 +2,7 @@ name: Mise à jour alertes SK
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "17 * * * *"    # Toutes les heures (horaire approximatif)
   workflow_dispatch:
 
 permissions:
